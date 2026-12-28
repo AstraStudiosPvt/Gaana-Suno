@@ -2,12 +2,12 @@
 
 <p align="center">
   <a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">
-    <img src="https://img.shields.io/badge/Download%20Latest%20Version-v9.5.16-1ED760?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Version" />
+    <img src="https://img.shields.io/badge/Download%20Latest%20Version-v9.5.17-1ED760?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Version" />
   </a>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">➡️ Download Latest Version (Gaana Suno v9.5.16 APK)</a></strong>
+  <strong><a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">➡️ Download Latest Version (Gaana Suno v9.5.17 APK)</a></strong>
 </p>
 
 ---
@@ -23,18 +23,18 @@
 | Detail | Value |
 | :--- | :--- |
 | **App Name** | Gaana Suno |
-| **Latest Version** | `v9.5.16` (`versionCode 100014`) |
+| **Latest Version** | `v9.5.17` (`versionCode 100015`) |
 | **Package ID** | `com.gaana.suno.app` |
 | **Platform** | Android `8.0+` (API 26 – API 36) |
 | **APK Size** | `~27.1 MB` (`28,422,144` bytes) |
 | **Developer / Brand** | Astra Studios |
-| **APK SHA-256** | `f193f27c2daa3e5e06bc047a51c6c337481f9e7bd762a6dbdb6d76d54efce9bd` |
+| **APK SHA-256** | `da8c7a2cf5ffccd4289355b19617a901c853841e7a7858286ff699b47db0c666` |
 
 ---
 
 ## Key Features
 
-- **Universal Fast Stream & Download Engine** — Automatic multi-client audio resolution with smart visitor token refresh and **512 KB HTTP Range chunking** so every song streams and downloads offline reliably across all Android devices at **~1.2–1.8 MB/s** (no throttling, no `HTTP 403` mid-stream cutoffs, no `Missing stream expire time` errors).
+- **Direct In-Process Offline Downloads** — Every Download button across Home, Search, Player, Playlists, and Albums now dispatches directly to the in-app download manager (zero silent background service blocks on Android 12–16), with instant toast confirmation, live **`0–100%` progress bar notifications**, **512 KB HTTP Range chunking (`~1.2–1.8 MB/s`)**, and smart multi-client stream fallback.
 - **Vibe & Audio Studio (Home Top-Bar Equalizer Button)** — Full Liquid Glass audio studio featuring **4 viral Vibe Modes** (*Normal*, *Slowed + Reverb*, *Nightcore*, *8D Club*), **8 EQ presets** (*Flat*, *Bass*, *Desi Beats*, *Bollywood*, *Vocal HD*, *Hip-Hop*, *Lo-Fi*, *Night*), live **Bass Boost**, **3D Surround**, **Loudness Boost (+10 dB)**, **Speed (`0.70x–1.50x`)**, and **Pitch (`0.75x–1.35x`)** sliders — persisted automatically across every track!
 - **Top Heads-Up Update Notifications** — High-priority banner alerts every **4 hours** in the background whenever a new release drops, with sound, vibration, update preview, and direct **Update Now** tap launching the in-app updater (no browser redirects!).
 - **Resumable In-App Auto-Updater (HTTP Range)** — Mandatory Liquid Glass **Update Required** card with scrollable changelog, live **MB/s speed, ETA countdown**, true **Pause / Resume** downloads that keep saved progress on flaky networks, **SHA-256 verification**, and automatic installer launch.
@@ -45,23 +45,21 @@
 
 ---
 
-## What's New in `v9.5.16`
+## What's New in `v9.5.17`
 
-- Fixed in-app song downloads failing silently or getting blocked with HTTP 403
-- Added 512 KB chunked Range downloader (~50x faster offline saves, 1.2–1.8 MB/s)
-- Fixed "Missing stream expire time" / PlaybackException 2000 on all devices
-- Added smart visitor session refresh & multi-client stream fallback (zero bot-block)
-- Added full-range (byte 0 + 1.5 MB) stream validation to reject cutoff URLs early
-- Fixed background download scheduler crash on Android 12–16 devices
-- Added live download status toasts (Downloading, Saved offline & clear error reason)
-- Auto-refreshes offline storage MB size immediately after saving or removing songs
+- Fixed Download buttons doing nothing (direct in-process download dispatch for all 14 buttons)
+- Bypasses Android 12–16 background startService & false network-validation stalls
+- Added instant toast feedback on tap (Downloading, Already saved offline, Saved offline & error details)
+- Added real-time status-bar download progress notification (0%–100% with emerald accent)
+- Fixed null-key HTTP response header safety inside the 512 KB chunked downloader
+- Preserves all v9.5.16 stream fixes (zero HTTP 403 cutoffs, zero "Missing stream expire time" crashes)
 
 ---
 
 ## How to Install
 
-1. If you already have **`v9.5.15`**, **`v9.5.14`**, or **`v9.5.12`**, simply open the app to update automatically **in-app**!
-2. For first-time installs, open the [**Latest Release**](https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest) page and download **`Gaana.Suno.v9.5.16.apk`**.
+1. If you already have **`v9.5.16`**, **`v9.5.15`**, **`v9.5.14`**, or **`v9.5.12`**, simply open the app to update automatically **in-app**!
+2. For first-time installs, open the [**Latest Release**](https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest) page and download **`Gaana.Suno.v9.5.17.apk`**.
 3. Tap the downloaded APK on your Android device (allow *"Install from unknown sources"* if prompted).
 4. Install over your existing app — all liked songs, playlists, and downloads stay safe!
 
