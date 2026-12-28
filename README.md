@@ -2,12 +2,12 @@
 
 <p align="center">
   <a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">
-    <img src="https://img.shields.io/badge/Download%20Latest%20Version-v9.5.11-1ED760?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Version" />
+    <img src="https://img.shields.io/badge/Download%20Latest%20Version-v9.5.12-1ED760?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Version" />
   </a>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">➡️ Download Latest Version (Gaana Suno v9.5.11 APK)</a></strong>
+  <strong><a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">➡️ Download Latest Version (Gaana Suno v9.5.12 APK)</a></strong>
 </p>
 
 ---
@@ -23,17 +23,18 @@
 | Detail | Value |
 | :--- | :--- |
 | **App Name** | Gaana Suno |
-| **Latest Version** | `v9.5.11` (`versionCode 100009`) |
+| **Latest Version** | `v9.5.12` (`versionCode 100010`) |
 | **Package ID** | `com.gaana.suno.app` |
 | **Platform** | Android `8.0+` (API 26 – API 36) |
-| **APK Size** | `~27.1 MB` (`28,372,992` bytes) |
+| **APK Size** | `~27.1 MB` (`28,389,376` bytes) |
 | **Developer / Brand** | Astra Studios |
-| **APK SHA-256** | `f5376d1c0b328f1226e474d18cef558faf92ccfdf20deaae4827f53c9771d502` |
+| **APK SHA-256** | `4bdb242bb057eb6e222e6e082a2ed057ee59ede788fad9c2155d8d1766b0e887` |
 
 ---
 
 ## Key Features
 
+- **In-App Direct Auto-Updater** — Mandatory Liquid Glass **Update Required** screen downloads the latest APK right inside the app with a live emerald progress bar, MB/percentage counter, APK integrity verification, and automatic Android installer launch (no browser/repo redirect).
 - **Liquid Glass UI Design** — Translucent frosted glass navigation bar, specular catchlight sheen, emerald rim highlights, frosted bottom-sheet menus, and glowing animated player backgrounds.
 - **4K / Native-Max Cover Art** — Automatically upgrades album, artist, playlist, and video cover art across Now Playing, Home, Search, Library, and Notifications to native-max / up to 4K UHD resolution (`3840px`) with smart fallback for video thumbnails.
 - **High Performance & Zero-Jank Rendering** — Cached glass gradients and optimized image loading keep scrolling and transitions smooth while keeping the APK lightweight (~27.1 MB).
@@ -46,20 +47,18 @@
 
 ---
 
-## What's New in `v9.5.11`
+## What's New in `v9.5.12`
 
-- **Three-Dots (`...`) Menu Visibility Fixed**: Resolved a critical color mismatch in the frosted Liquid Glass bottom sheet where menu text and icons matched the sheet background. All options (**Play**, **Play Next**, **Add to Queue**, **Like**, **Share**, **In-App Download**, and more) now render crisply in both Light and Dark themes.
-- **4K / Native-Max Cover Art Upgrade**: Upgraded song, album, artist, playlist, and video cover loading across the app to serve native-max / up to **4K (`3840×2160`)** artwork instead of low-resolution `544px` thumbnails, with aspect-ratio preservation and smart `maxresdefault → sddefault → original` fallback on YouTube video thumbnails.
-- **Complete Artist & Song Search** *(from `v9.5.10`)*: Searching any artist or song on the **All** tab loads up to **40+ deduplicated songs** directly beneath Top result.
-- **Persistent In-App Downloads & Liked Songs**: Downloaded songs and liked songs stay preserved safely across future updates.
+- **In-App Direct Download & Auto-Install Updater**: Tapping **Update Now** now downloads the latest APK directly inside the Liquid Glass update screen — showing a glowing emerald progress bar, live MB / percentage counter, APK integrity verification, and automatic installer launch (with auto-resume after enabling *"Install unknown apps"* permission). No browser or repository page opens!
+- **All `v9.5.11` & Earlier Fixes Included**: Visible high-contrast Liquid Glass three-dots (`...`) menus (**Play**, **Play Next**, **Add to Queue**, **Like**, **Share**, **In-App Download**), **4K / native-max cover art**, complete **40+ song** artist search on the **All** tab, and persistent in-app downloads & liked songs across updates.
 
 ---
 
 ## How to Install
 
-1. Open the [**Latest Release**](https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest) page.
-2. Download the **`Gaana.Suno.v9.5.11.apk`** file listed under **Assets**.
-3. Tap the downloaded APK on your Android device (allow *"Install from unknown sources"* for your browser or file manager if prompted).
+1. Open the [**Latest Release**](https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest) page *(only needed once — future updates install directly inside the app!)*.
+2. Download the **`Gaana.Suno.v9.5.12.apk`** file listed under **Assets**.
+3. Tap the downloaded APK on your Android device (allow *"Install from unknown sources"* if prompted).
 4. Install and enjoy **Gaana Suno**!
 
 ---
@@ -67,5 +66,5 @@
 ## Support & Updates
 
 - Follow official releases at [**AstraStudiosPvt/Gaana-Suno/releases**](https://github.com/AstraStudiosPvt/Gaana-Suno/releases).
-- In-app update prompts keep you informed whenever a new release is available.
+- In-app update prompts keep you updated automatically whenever a new release is available.
 - Built and presented by **Astra Studios**.
