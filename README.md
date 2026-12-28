@@ -2,12 +2,12 @@
 
 <p align="center">
   <a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">
-    <img src="https://img.shields.io/badge/Download%20Latest%20Version-v9.5.12-1ED760?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Version" />
+    <img src="https://img.shields.io/badge/Download%20Latest%20Version-v9.5.13-1ED760?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Version" />
   </a>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">➡️ Download Latest Version (Gaana Suno v9.5.12 APK)</a></strong>
+  <strong><a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">➡️ Download Latest Version (Gaana Suno v9.5.13 APK)</a></strong>
 </p>
 
 ---
@@ -23,41 +23,48 @@
 | Detail | Value |
 | :--- | :--- |
 | **App Name** | Gaana Suno |
-| **Latest Version** | `v9.5.12` (`versionCode 100010`) |
+| **Latest Version** | `v9.5.13` (`versionCode 100011`) |
 | **Package ID** | `com.gaana.suno.app` |
 | **Platform** | Android `8.0+` (API 26 – API 36) |
 | **APK Size** | `~27.1 MB` (`28,389,376` bytes) |
 | **Developer / Brand** | Astra Studios |
-| **APK SHA-256** | `4bdb242bb057eb6e222e6e082a2ed057ee59ede788fad9c2155d8d1766b0e887` |
+| **APK SHA-256** | `9a7e365fdd2810373a8ffea3584b2c6a9d1bd0db9966ad79dd3924e09ad35cf8` |
 
 ---
 
 ## Key Features
 
-- **In-App Direct Auto-Updater** — Mandatory Liquid Glass **Update Required** screen downloads the latest APK right inside the app with a live emerald progress bar, MB/percentage counter, APK integrity verification, and automatic Android installer launch (no browser/repo redirect).
-- **Liquid Glass UI Design** — Translucent frosted glass navigation bar, specular catchlight sheen, emerald rim highlights, frosted bottom-sheet menus, and glowing animated player backgrounds.
-- **4K / Native-Max Cover Art** — Automatically upgrades album, artist, playlist, and video cover art across Now Playing, Home, Search, Library, and Notifications to native-max / up to 4K UHD resolution (`3840px`) with smart fallback for video thumbnails.
-- **High Performance & Zero-Jank Rendering** — Cached glass gradients and optimized image loading keep scrolling and transitions smooth while keeping the APK lightweight (~27.1 MB).
-- **Clean Black & White Brand Identity** — Crisp metallic monochrome launcher icon centered cleanly across circular, squircle, and rounded-square icon masks, paired with a matching in-app header emblem.
-- **Clear Synced Lyrics** — High-contrast **black lyrics** in Light mode and crisp white lyrics in Dark mode for comfortable readability on every track.
-- **Dynamic Cover-Art Notifications** — Media notifications extract vibrant dominant colors directly from the currently playing song's album cover *(on Android OEM skins that support MediaStyle colorization)*.
-- **Minimal Floating Startup Pill** — Clean iconless Liquid Glass `"Astra Studios Presents"` pill that adapts automatically to Light and Dark themes without cluttering the interface.
-- **Distraction-Free Home Header** — Streamlined top bar displaying `GANNA SUNO` alongside quick access to **History**, **Stats**, and **Notifications** with unnecessary clutter removed.
+- **In-App Direct Auto-Updater with SHA-256 Verification** — Mandatory Liquid Glass **Update Required** screen downloads the latest APK right inside the app with live **MB/s speed, ETA countdown**, emerald progress bar, **Stop Download** retry control, cryptographic **SHA-256 integrity verification**, and automatic Android installer launch.
+- **Liquid Glass Story Card Sharing (4K)** — Share any song as a custom **1080×1920 Liquid Glass story card** with 4K cover art, cover-tinted ambient glow, optional lyric/quote text, and live preview — plus direct song-link sharing.
+- **Smart Cover Art Quality Control** — Defaults to **Auto (Wi-Fi 4K / Mobile Data HD)** and lets you switch anytime between **Auto**, **Always 4K (`3840px`)**, and **Data Saver (`1200px`)** right inside the Share sheet.
+- **Liquid Glass UI Design** — Translucent frosted glass navigation bar, specular catchlight sheen, emerald rim highlights, unified emerald drag handles across all bottom-sheet menus, and glowing animated player backgrounds.
+- **Clean Black & White Brand Identity** — Crisp metallic monochrome launcher icon centered across all icon masks, paired with a matching in-app header emblem and unified **`GAANA SUNO`** wordmark.
+- **Clear Synced Lyrics** — High-contrast **black lyrics** in Light mode and crisp white lyrics in Dark mode.
+- **Sharp Lockscreen & Notification Art** — Cover-art colorized media notifications with upgraded **768px** artwork cap.
+- **Minimal Floating Startup Pill** — Clean iconless Liquid Glass `"Astra Studios Presents"` pill that adapts automatically to Light and Dark themes.
 - **Consistent Signing for Seamless Updates** — Future updates install directly over existing versions without losing your app data, liked songs, playlists, or in-app downloads.
 
 ---
 
-## What's New in `v9.5.12`
+## What's New in `v9.5.13`
 
-- **In-App Direct Download & Auto-Install Updater**: Tapping **Update Now** now downloads the latest APK directly inside the Liquid Glass update screen — showing a glowing emerald progress bar, live MB / percentage counter, APK integrity verification, and automatic installer launch (with auto-resume after enabling *"Install unknown apps"* permission). No browser or repository page opens!
-- **All `v9.5.11` & Earlier Fixes Included**: Visible high-contrast Liquid Glass three-dots (`...`) menus (**Play**, **Play Next**, **Add to Queue**, **Like**, **Share**, **In-App Download**), **4K / native-max cover art**, complete **40+ song** artist search on the **All** tab, and persistent in-app downloads & liked songs across updates.
+- **Liquid Glass Story Card Studio (`Share`)**: Tapping **Share** on Now Playing or any song's menu now opens a sleek Liquid Glass Share sheet with a **1080×1920 4K Story Card** generator (editable quote/lyric line + cover-tinted glass card + instant PNG share) and direct **Share Link**.
+- **Smart Art Quality Toggle**: Added **Auto (Wi-Fi 4K / Data HD)**, **Always 4K**, and **Data Saver (HD)** toggle inside the Share sheet.
+- **Hardened In-App Auto-Updater**: Added live **MB/s download speed + ETA**, in-card **Stop Download** control for stalled networks, and strict **SHA-256 checksum verification** before launching the installer.
+- **Notification Redirect Fixed**: Tapping the update notification action now opens the app straight into the in-app Liquid Glass updater instead of opening a browser repo page.
+- **Menu & UI Polish**:
+  - Removed redundant **`Open with Downloader`** entries so in-app **Download** stays front and center.
+  - Fixed Home header spelling to **`GAANA SUNO`**.
+  - Added balanced horizontal padding around the Now Playing artist marquee to stop abrupt edge clipping.
+  - Unified the **emerald Liquid Glass drag handle** across all bottom sheets.
+  - Bumped lockscreen/notification cover art cap from `512px` to **`768px`**.
 
 ---
 
 ## How to Install
 
-1. Open the [**Latest Release**](https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest) page *(only needed once — future updates install directly inside the app!)*.
-2. Download the **`Gaana.Suno.v9.5.12.apk`** file listed under **Assets**.
+1. If you already have **`v9.5.12`**, simply open the app to update automatically **in-app**!
+2. For first-time installs (or upgrading from `v9.5.11` and earlier), open the [**Latest Release**](https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest) page and download **`Gaana.Suno.v9.5.13.apk`**.
 3. Tap the downloaded APK on your Android device (allow *"Install from unknown sources"* if prompted).
 4. Install and enjoy **Gaana Suno**!
 
@@ -66,5 +73,4 @@
 ## Support & Updates
 
 - Follow official releases at [**AstraStudiosPvt/Gaana-Suno/releases**](https://github.com/AstraStudiosPvt/Gaana-Suno/releases).
-- In-app update prompts keep you updated automatically whenever a new release is available.
 - Built and presented by **Astra Studios**.
