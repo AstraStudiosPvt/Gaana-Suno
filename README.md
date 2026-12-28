@@ -2,12 +2,12 @@
 
 <p align="center">
   <a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">
-    <img src="https://img.shields.io/badge/Download%20Latest%20Version-v9.5.4-1ED760?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Version" />
+    <img src="https://img.shields.io/badge/Download%20Latest%20Version-v9.5.6-1ED760?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Version" />
   </a>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">➡️ Download Latest Version (Gaana Suno v9.5.4 APK)</a></strong>
+  <strong><a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">➡️ Download Latest Version (Gaana Suno v9.5.6 APK)</a></strong>
 </p>
 
 ---
@@ -23,12 +23,12 @@
 | Detail | Value |
 | :--- | :--- |
 | **App Name** | Gaana Suno |
-| **Latest Version** | `v9.5.4` (`versionCode 100002`) |
+| **Latest Version** | `v9.5.6` (`versionCode 100004`) |
 | **Package ID** | `com.gaana.suno.app` |
 | **Platform** | Android `8.0+` (API 26 – API 36) |
 | **APK Size** | `~27.1 MB` (`28,372,992` bytes) |
 | **Developer / Brand** | Astra Studios |
-| **APK SHA-256** | `91db80e2b0aa30b5336982863fcfbe813aca66d7526a2b498a08137e1a599f61` |
+| **APK SHA-256** | `e950e2a5589e969efa592cf653d94be525312f70cf4acabad264aadf5fd9fc2b` |
 
 ---
 
@@ -45,7 +45,7 @@
 
 ---
 
-## What's New in `v9.5.4`
+## What's New in `v9.5.6`
 
 - Removed the delayed startup bottom-sheet popup for a clean, uninterrupted launch experience.
 - Removed the extra onboarding wizard so the app opens straight to Home.
@@ -54,14 +54,14 @@
 - Upgraded launcher, notification, and in-app header branding to crisp Black & White metallic artwork.
 - Fixed Light-mode lyrics contrast so lyrics render cleanly in black.
 - Optimized Liquid Glass shader caching and icon assets for faster performance and smaller APK size.
-- Bumped version to **`v9.5.4` (`versionCode 100002`)**.
+- Bumped version to **`v9.5.6` (`versionCode 100004`)**.
 
 ---
 
 ## How to Install
 
 1. Open the [**Latest Release**](https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest) page.
-2. Download the **`Gaana.Suno.v9.5.4.apk`** file listed under **Assets**.
+2. Download the **`Gaana.Suno.v9.5.6.apk`** file listed under **Assets**.
 3. Tap the downloaded APK on your Android device (allow *"Install from unknown sources"* for your browser or file manager if prompted).
 4. Install and enjoy **Gaana Suno**!
 
