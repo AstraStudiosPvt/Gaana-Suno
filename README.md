@@ -2,19 +2,25 @@
 
 <p align="center">
   <a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">
-    <img src="https://img.shields.io/badge/Download%20Latest%20Version-v9.5.17-1ED760?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Version" />
+    <img src="https://img.shields.io/badge/Android%20Latest-v9.5.17-1ED760?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Android Version" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/tag/windows-v1.0.0">
+    <img src="https://img.shields.io/badge/Windows%2010%2F11-v1.0.0-1ED760?style=for-the-badge&logo=windows&logoColor=white" alt="Download Gaana Suno for Windows 10/11" />
   </a>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">➡️ Download Latest Version (Gaana Suno v9.5.17 APK)</a></strong>
+  <strong><a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest">➡️ Download Latest Android APK (v9.5.17)</a></strong>
+  &nbsp;•&nbsp;
+  <strong><a href="https://github.com/AstraStudiosPvt/Gaana-Suno/releases/tag/windows-v1.0.0">💻 Download Windows 10/11 Desktop (v1.0.0)</a></strong>
 </p>
 
 ---
 
-**Gaana Suno** is a modern, fast, **Liquid Glass** music player for Android crafted by **Astra Studios**. Built for clean aesthetics, smooth 60–120fps scrolling, sharp typography, and powerful audio customization, Gaana Suno delivers a flagship listening experience with luminous emerald glass accents.
+**Gaana Suno** is a modern, fast, **Liquid Glass** music player for **Android** and **Windows 10/11** crafted by **Astra Studios (Shivu OFC)**. Built for clean aesthetics, smooth 60–120fps scrolling, sharp typography, and powerful audio customization, Gaana Suno delivers a flagship listening experience with luminous emerald glass accents.
 
-> **Official Releases Only:** This repository distributes official signed APK releases of **Gaana Suno**. Source code and signing assets are **not** published in this repository.
+> **Official Releases Only:** This repository distributes official signed APK and Windows EXE releases of **Gaana Suno**. Source code and signing assets are **not** published in this repository.
 
 ---
 
@@ -62,6 +68,26 @@
 2. For first-time installs, open the [**Latest Release**](https://github.com/AstraStudiosPvt/Gaana-Suno/releases/latest) page and download **`Gaana.Suno.v9.5.17.apk`**.
 3. Tap the downloaded APK on your Android device (allow *"Install from unknown sources"* if prompted).
 4. Install over your existing app — all liked songs, playlists, and downloads stay safe!
+
+---
+
+## Windows 10 / 11 Desktop (`v1.0.0`)
+
+| Detail | Value |
+| :--- | :--- |
+| **Platform** | Windows 10 / 11 (64-bit) |
+| **Latest Desktop Version** | `windows-v1.0.0` |
+| **Installer (Recommended)** | [`Gaana-Suno-Windows-x64-Setup.exe`](https://github.com/AstraStudiosPvt/Gaana-Suno/releases/download/windows-v1.0.0/Gaana-Suno-Windows-x64-Setup.exe) (`~81.2 MB`) |
+| **Setup SHA-256** | `eb0ca0d1465a79d426d63b5044f9946e504d80adb0d5121f2c324703837fa4fc` |
+| **Portable (No Install)** | [`Gaana-Suno-Windows-x64-Portable.exe`](https://github.com/AstraStudiosPvt/Gaana-Suno/releases/download/windows-v1.0.0/Gaana-Suno-Windows-x64-Portable.exe) (`~80.9 MB`) |
+| **Portable SHA-256** | `d2bd09cac8a699c04249cd51d9513377c09b54062f26a0ea1d250dce3fbc8e7d` |
+
+- **Liquid Glass Desktop UI** — Frameless Obsidian Dark & Frosted Mint Light modes, dynamic cover-art ambient glow & live visualizer.
+- **Fast Streaming & Offline Downloads** — 512 KB chunked streaming & offline storage in `%APPDATA%\Gaana Suno\downloads`.
+- **Live Vibe & Audio Studio** — *Slowed + Reverb*, *Nightcore*, *8D Auto-Pan*, 8 EQ presets, Bass Boost, Loudness, Speed & Pitch sliders.
+- **Synced Lyrics & Story Cards** — Click-to-seek timestamped lyrics (jet-black in Light mode) + **1080×1920** *Glass / Minimal / Vinyl* PNG export.
+- **Windows Native** — System Tray, Global Media Keys, Windows Media Flyout & full keyboard shortcuts (`Space`, `Ctrl+K`, `←/→`, `↑/↓`, `L`, `M`).
+- *First launch note:* Because the Windows build is unsigned, click **More info → Run anyway** if Windows SmartScreen prompts on first run.
 
 ---
 
